@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyrics-automation"
+version = "0.1.0"
+description = "Modular lyrics video automation pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Copilot"}]
+license = {text = "Proprietary"}
+
+[project.scripts]
+lyrics-automation = "lyrics_pipeline.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
